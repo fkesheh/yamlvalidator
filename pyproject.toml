@@ -1,0 +1,17 @@
+[tool.poetry]
+name = "yamlvalidator"
+version = "0.1.0"
+description = "YAML validator using yamale and pydantic"
+authors = ["Foad Kesheh"]
+readme = "README.md"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.13"
+yamale = "^6.0.0"
+pydantic = "^2.11.0"
+pyyaml = "^6.0.2"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

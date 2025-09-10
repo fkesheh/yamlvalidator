@@ -1,0 +1,7 @@
+name: str()
+version: str()
+database:
+  host: str()
+  port: int(min=1, max=65535)
+  name: str()
+features: list(str())
